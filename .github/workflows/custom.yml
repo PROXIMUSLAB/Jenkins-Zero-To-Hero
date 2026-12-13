@@ -16,7 +16,7 @@ jobs:
       PATH: /opt/java/jdk-17/bin:/opt/maven/current/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
 
     steps:
-      - name: Checkout Code
+      - name: Checkout Code this jAVA
         uses: actions/checkout@v4
 
       - name: Build and Test (Maven)
