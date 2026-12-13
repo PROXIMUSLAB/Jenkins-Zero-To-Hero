@@ -36,7 +36,11 @@ jobs:
 
       - name: Trivy Scan Java JAR
         uses: aquasecurity/trivy-action@v0.36.0
+        env:
+           TRIVY_CACHE_DIR: /home/githubcicd/.cache/trivy
         with:
+          version: 'v0.77.0'
+          cache: 'true'
           scan-type: 'fs'
           scan-ref: 'java-maven-sonar-argocd-helm-k8s/spring-boot-app/target/spring-boot-web.jar'
           format: 'table'
